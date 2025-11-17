@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.btn{
+    padding: 0.75rem 2rem;/*1rem es igual a 16px y 2rem son 34px*/
+    border: none;
+    border-radius: 0.5rem;
+    font-size: 1.15rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+.btn-primary{
+    background: rgb(236, 128, 182);
+    color: aliceblue;
+}
+.btn-primary:hover{
+    background-color: rgb(186, 170, 201);
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+.nosotros{
+    padding: 3rem 0;
+}
+.nosotros-title{
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.nosotros-title h2{
+    font-family: tahoma;
+    font-size: 3rem;
+    font-weight: bold;
+    background: linear-gradient(45deg,#ce99c8,rgba(25, 152, 166, 0.535));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color:transparent;
+    margin-bottom: 1rem;
+}
+.nosotros-title p{
+    color: rgb(246, 121, 198);
+    font-size: 1.25rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.nosotros-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+    gap: 2rem;
+}
+.nosotros-card{
+    background-color: bisque;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgb(126, 77, 126);
+    border-radius: 1rem ;
+    padding: 2rem;
+    transition:box-shadow 0.3s;
+}
+.nosotros-card:hover{
+    box-shadow: 0 10px 25px rgba(189, 149, 189, 0.6);
+}
+.nosotros-icon{
+    width: 50px;
+    height: 50px;
+    background: #ce99c8;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+.nosotros-card{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #83dddd;
+    font-size: 1.5rem;
+    margin-bottom: 0.7rem;
+}
+.nosotros-card p{
+    color:rgb(0, 0, 0);
+    margin-bottom: 1.5rem;
+    font-family: Arial;
+}
+/*estilo para modal- desplegable*/
+.modal-checkbox{
+    display: none;
+}
+.modal-overlay{
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s;
+    z-index: 2000;
+}
+.modal-checkbox:checked +.modal-overlay{
+    opacity: 1;
+    visibility: visible;
+}
+.modal-content{
+    background: white;
+    border: solid 2px violet;
+    border-radius: 1rem;
+    padding: 2rem;
+    max-width: 600px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    transform: scale(0.5);
+    transition: transform(0.3s);
+}
+.modal-checkbox:checked +.modal-overlay .modal-content{
+    transform: scale(1);
+ }
+.close-modal{
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background-color: deeppink;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: rgb(0, 0, 0);
+}
+.modal-header{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+.modal-header h3{
+    color: darkmagenta;
+    font-size: 1.5rem;
+}
+.modal-price{
+    color: darkblue;
+    font-size: 1.2rem;
+    font-weight: 600;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.modal-description{
+    color: black;
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.features-title{
+    color: darkmagenta;
+    font-size: 1.2rem;
+    font-weight: 600px;
+    margin-bottom: 1rem;
+}
+.features-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+.feature-item{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.feature-dot{
+    width: 8px;
+    height: 8px;
+    background: #ce99c8;
+    border-radius: 50%;
+}
+.feature-text{
+    color: black;
+    font-size: 0.9rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}

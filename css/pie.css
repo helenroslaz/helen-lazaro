@@ -1,0 +1,38 @@
+footer{
+    background: -webkit-linear-gradient( to right ,hsla(155, 58%, 72%, 0.459), hsla(317,45%,52%,0.664)),url(../makeup/ff142b110ae3332876e8f9b69aa671c6.jpg);
+    background: linear-gradient( to right ,hsla(187, 51%, 76%, 0.459), hsla(317,45%,52%,0.664)),url(../makeup/ff142b110ae3332876e8f9b69aa671c6.jpg);
+    background-size: cover;
+    padding: 60px 0 40px 0;
+    margin: auto;
+    overflow: hidden;
+}
+.contenedor-footer{
+    display: flex;
+    width: 90%;
+    justify-content: space-evenly;
+    margin: auto;
+    padding-bottom: 50px;
+    border-bottom: 50px;
+    border-bottom: 2px double rgb(255, 255, 255);
+}
+.content-foo{
+    text-align: center;
+    font-family: helvetica;
+}
+.content-foo h4{
+    color: rgb(241, 241, 241);
+    border: 3px dotted rgb(255, 255, 255);
+    padding-bottom: 10px;
+    padding-bottom: 10px;
+}
+.content-foo p{
+    color: rgb(255, 255, 255);
+    font-family: helvetica;
+}
+.titulo-final{
+    text-align: center;
+    color: aliceblue;
+    margin: 20px 0 10px 0;
+    font-size: 25px;
+    font-family: helvetica;
+}
